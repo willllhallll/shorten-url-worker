@@ -10,7 +10,7 @@
   ],
   "routes": [
     {
-      "pattern": "urls.willhall.uk",
+      "pattern": "urls.paperchaincollective.uk",
       "custom_domain": true
     }
   ]
