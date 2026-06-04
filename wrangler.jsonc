@@ -1,0 +1,17 @@
+{
+  "name": "short_url_worker",
+  "compatibility_date": "2026-06-04",
+  "main": "src/index.js",
+  "kv_namespaces": [
+    {
+      "binding": "SHORT_URL_MAPPINGS",
+      "id": "e76890891e5a4084bb094f74dced39c4"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "urls.willhall.uk",
+      "custom_domain": true
+    }
+  ]
+}
