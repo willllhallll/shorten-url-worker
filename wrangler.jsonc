@@ -1,5 +1,5 @@
 {
-  "name": "short_url_worker",
+  "name": "shorten-url-worker",
   "compatibility_date": "2026-06-04",
   "main": "src/index.js",
   "kv_namespaces": [
